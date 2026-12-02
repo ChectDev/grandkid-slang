@@ -109,3 +109,23 @@ main {
 
 .day-nav { display: flex; gap: 12px; }
 .day-nav .big-btn { font-size: 1rem; }
+
+/* Title in the header links back to the home page */
+header h1 a { color: #fff; text-decoration: none; }
+
+/* Links at the bottom of every page */
+footer {
+  text-align: center;
+  padding: 24px 16px 40px;
+  font-size: 1rem;
+  color: #555;
+}
+footer a, .page a { color: #1f4e8c; }
+footer a { padding: 8px 4px; display: inline-block; }
+
+/* About and Privacy pages */
+.page h2 { font-size: 2rem; color: #1f4e8c; margin: 16px 0 8px; }
+.page h3 { color: #1f4e8c; margin: 28px 0 8px; }
+.page li { margin-bottom: 8px; }
+.back-link { display: inline-block; padding: 8px 0; font-size: 1.1rem; }
+.updated { color: #555; font-style: italic; }
