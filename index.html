@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grandkid Slang: Word of the Day</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Grandkid Slang</h1>
+    <p class="tagline">One new word a day. Surprise the grandkids!</p>
+  </header>
+
+  <main>
+    <p id="date" class="date"></p>
+
+    <section class="card">
+      <h2 id="word"></h2>
+      <p id="sayIt" class="say-it"></p>
+
+      <h3>What it means</h3>
+      <p id="meaning"></p>
+
+      <h3>Where it came from</h3>
+      <p id="history"></p>
+    </section>
+
+    <section class="card send-card">
+      <h3>Try it in a text</h3>
+      <p id="example" class="example"></p>
+      <button id="copyBtn" class="big-btn">📋 Copy this sentence</button>
+      <button id="shareBtn" class="big-btn secondary" hidden>📱 Send it to family</button>
+      <p id="copied" class="copied" role="status"></p>
+    </section>
+
+    <!-- AD SPACE: later, your ad code (like Google AdSense) goes here -->
+    <div class="ad-slot">Advertisement</div>
+
+    <nav class="day-nav">
+      <button id="prevBtn" class="big-btn secondary">← Yesterday's word</button>
+      <button id="nextBtn" class="big-btn secondary">Next day →</button>
+    </nav>
+  </main>
+
+  <script src="words.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+/* Big text, strong contrast, large buttons: easy on older eyes and fingers. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background: #fdf8f0;
+}
+
+header {
+  background: #1f4e8c;
+  color: #fff;
+  text-align: center;
+  padding: 24px 16px;
+}
+header h1 { margin: 0; font-size: 2rem; }
+.tagline { margin: 4px 0 0; font-size: 1.1rem; }
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.date {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #555;
+  margin: 8px 0 16px;
+}
+
+.card {
+  background: #fff;
+  border: 2px solid #e2d9c8;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 2.6rem;
+  margin: 0;
+  color: #1f4e8c;
+}
+.say-it { margin: 0 0 8px; font-style: italic; color: #555; }
+
+.card h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #7a5c2e;
+  margin: 20px 0 4px;
+}
+.card p { margin: 0; }
+
+.send-card { background: #fff8e6; border-color: #f0c96a; }
+.send-card h3 { margin-top: 0; }
+
+.example {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 8px 0 20px !important;
+}
+
+.big-btn {
+  display: block;
+  width: 100%;
+  min-height: 64px;
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: #fff;
+  background: #1f4e8c;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.big-btn:active { transform: scale(0.98); }
+.big-btn.secondary {
+  background: #fff;
+  color: #1f4e8c;
+  border: 3px solid #1f4e8c;
+}
+.big-btn:disabled { opacity: 0.35; cursor: default; }
+
+.copied {
+  text-align: center;
+  font-weight: bold;
+  color: #1f4e8c;
+  min-height: 1.5em;
+}
+
+.ad-slot {
+  border: 2px dashed #bbb;
+  border-radius: 12px;
+  color: #999;
+  text-align: center;
+  padding: 40px 16px;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+}
+
+.day-nav { display: flex; gap: 12px; }
+.day-nav .big-btn { font-size: 1rem; }
