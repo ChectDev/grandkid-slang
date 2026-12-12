@@ -513,5 +513,533 @@ const WORDS = [
     "history": "Has meant a song you can dance to for decades, and young people still say it constantly.",
     "tip": "Use it when someone shares a song you like.",
     "example": "That new song you showed me is a bop."
+  },
+  {
+    "word": "Situationship",
+    "sayIt": "sit-choo-AY-shun-ship",
+    "meaning": "A romantic relationship that has no clear label. More than friends, less than official.",
+    "history": "A mix of \"situation\" and \"relationship.\" It became common online around 2017.",
+    "tip": "Ask about it gently. Young people are often unsure themselves.",
+    "example": "So is she your girlfriend, or is it a situationship?"
+  },
+  {
+    "word": "Red flag",
+    "sayIt": "red FLAG",
+    "meaning": "A warning sign that something or someone is bad news.",
+    "history": "Red flags have meant danger for centuries. TikTok dating advice made the phrase hugely popular again.",
+    "tip": "Use it for any warning sign, from a sketchy car dealer to a rude date.",
+    "example": "He didn't hold the door for you? Red flag."
+  },
+  {
+    "word": "Green flag",
+    "sayIt": "green FLAG",
+    "meaning": "A good sign. Something that shows a person is kind or trustworthy.",
+    "history": "Created online as the happy opposite of a \"red flag.\"",
+    "tip": "A sweet way to approve of someone's new partner.",
+    "example": "He called to thank me for dinner. Green flag!"
+  },
+  {
+    "word": "Gaslighting",
+    "sayIt": "GAS-ly-ting",
+    "meaning": "Tricking someone into doubting their own memory or judgment.",
+    "history": "From the 1944 movie Gaslight, where a husband dims the lights and insists his wife is imagining it. Merriam-Webster made it Word of the Year in 2022.",
+    "tip": "It's a serious word, but people also use it jokingly for tiny fibs.",
+    "example": "You said you'd call Sunday, and now you say you never promised? Don't gaslight me!"
+  },
+  {
+    "word": "Gatekeep",
+    "sayIt": "GAYT-keep",
+    "meaning": "To keep something good to yourself instead of sharing it.",
+    "history": "A \"gatekeeper\" controls who gets in. Online in the 2010s it came to mean hiding a great secret, like a favorite restaurant.",
+    "tip": "Use it when someone won't share a recipe or a great find.",
+    "example": "Stop gatekeeping and tell me where you got that sweater."
+  },
+  {
+    "word": "Clout",
+    "sayIt": "KLOWT",
+    "meaning": "Fame or influence, especially online.",
+    "history": "Has meant power or influence for over a century. Social media made it about followers and attention.",
+    "tip": "\"Clout chasing\" means doing something just to get attention.",
+    "example": "Grandpa's fishing photo got 40 likes. He has clout now."
+  },
+  {
+    "word": "Clapback",
+    "sayIt": "KLAP-bak",
+    "meaning": "A quick, clever comeback to criticism.",
+    "history": "Popularized by Ja Rule's 2003 song \"Clap Back,\" then spread across social media.",
+    "tip": "Perfect for a witty reply when someone teases you.",
+    "example": "When your uncle joked about my cooking, I had the perfect clapback."
+  },
+  {
+    "word": "Shade",
+    "sayIt": "SHAYD",
+    "meaning": "A subtle insult or a sly dig. \"Throwing shade\" means hinting at criticism.",
+    "history": "From ballroom culture, made famous by the 1990 documentary Paris Is Burning.",
+    "tip": "Say \"no shade\" before an honest opinion to show you don't mean it as an insult.",
+    "example": "No shade, but your brother's chili needs more salt."
+  },
+  {
+    "word": "Basic",
+    "sayIt": "BAY-sik",
+    "meaning": "Plain, predictable, or following every popular trend.",
+    "history": "The slang meaning took off around 2014, often joking about pumpkin spice lattes.",
+    "tip": "Fun to say about yourself when you love something everyone loves.",
+    "example": "I got a pumpkin spice latte. I know, I'm basic."
+  },
+  {
+    "word": "Cringe",
+    "sayIt": "KRINJ",
+    "meaning": "Awkward or embarrassing to watch.",
+    "history": "\"Cringe\" once only meant to wince. Online in the 2010s it became a word for anything embarrassing.",
+    "tip": "Grandkids may call your dance moves cringe. Own it.",
+    "example": "I tried a TikTok dance. It was very cringe."
+  },
+  {
+    "word": "Savage",
+    "sayIt": "SAV-ij",
+    "meaning": "Bold, blunt, or harsh in an impressive way.",
+    "history": "Its slang meaning of fearless and brutally honest became popular in the 2010s.",
+    "tip": "A compliment for a bold move or a sharp joke.",
+    "example": "You told the referee he needed glasses? Savage."
+  },
+  {
+    "word": "Squad",
+    "sayIt": "SKWAD",
+    "meaning": "Your group of close friends.",
+    "history": "An old military word. \"Squad goals\" was everywhere online around 2015.",
+    "tip": "Call your card club or church friends your squad.",
+    "example": "My bridge squad is coming over Thursday."
+  },
+  {
+    "word": "Fam",
+    "sayIt": "FAM",
+    "meaning": "Family, or close friends who feel like family.",
+    "history": "Short for \"family.\" Common in hip-hop since the 1990s.",
+    "tip": "Perfect for starting a family group text.",
+    "example": "Love you, fam. See everyone at Christmas!"
+  },
+  {
+    "word": "Bae",
+    "sayIt": "BAY",
+    "meaning": "Sweetheart. Your boyfriend, girlfriend, or spouse.",
+    "history": "Probably short for \"babe.\" Some say it means \"before anyone else.\" It was huge around 2014.",
+    "tip": "Calling your spouse of 50 years \"bae\" is guaranteed to get a laugh.",
+    "example": "Bae and I are celebrating our 50th anniversary!"
+  },
+  {
+    "word": "Dope",
+    "sayIt": "DOHP",
+    "meaning": "Cool or excellent.",
+    "history": "Jazz musicians used it in the mid-1900s, and hip-hop kept it alive.",
+    "tip": "A safe all-purpose compliment.",
+    "example": "Your science fair project was dope."
+  },
+  {
+    "word": "On fleek",
+    "sayIt": "on FLEEK",
+    "meaning": "Perfect. Flawless. Usually about looks.",
+    "history": "Coined in a 2014 Vine video by Kayla Newman, who said her eyebrows were \"on fleek.\"",
+    "tip": "A bit old-school now, which makes it extra funny coming from a grandparent.",
+    "example": "My hair is on fleek for the wedding."
+  },
+  {
+    "word": "Yeet",
+    "sayIt": "YEET",
+    "meaning": "To throw something hard. Also a shout of excitement.",
+    "history": "Spread from a 2014 Vine dance video and became a word for flinging things.",
+    "tip": "Say it when tossing something, like old leftovers.",
+    "example": "That moldy bread? I yeeted it."
+  },
+  {
+    "word": "Finsta",
+    "sayIt": "FIN-stuh",
+    "meaning": "A second, private Instagram account shared only with close friends.",
+    "history": "A mix of \"fake\" and \"Instagram.\" Common since the mid-2010s.",
+    "tip": "Ask about it jokingly. Most teens have one.",
+    "example": "Do you post the real pictures on your finsta?"
+  },
+  {
+    "word": "Lewk",
+    "sayIt": "LOOK",
+    "meaning": "A bold, stylish outfit or appearance.",
+    "history": "A playful spelling of \"look,\" made popular by drag culture and TV's RuPaul's Drag Race.",
+    "tip": "Use it for a memorable outfit.",
+    "example": "Grandma's Easter hat? That's a lewk."
+  },
+  {
+    "word": "Sending me",
+    "sayIt": "SEN-ding mee",
+    "meaning": "Making me laugh really hard.",
+    "history": "Popular on Twitter in the 2010s, as in \"this is sending me to the moon.\"",
+    "tip": "Reply with it when a grandkid sends a funny video.",
+    "example": "That picture of the dog in sunglasses is sending me."
+  },
+  {
+    "word": "No chill",
+    "sayIt": "noh CHIL",
+    "meaning": "No self-control. Doing too much.",
+    "history": "From \"chill,\" meaning calm. \"No chill\" became popular in the 2010s.",
+    "tip": "Great for teasing about over-the-top behavior.",
+    "example": "Your grandpa yelled at the TV for three hours. He has no chill."
+  },
+  {
+    "word": "OK boomer",
+    "sayIt": "oh-KAY BOO-mer",
+    "meaning": "A playful eye-roll at someone who sounds old-fashioned.",
+    "history": "Went viral in 2019. A young New Zealand lawmaker even said it in Parliament.",
+    "tip": "Beat the grandkids to the punch and say it about yourself.",
+    "example": "I still print my emails. OK boomer, I know."
+  },
+  {
+    "word": "Skibidi",
+    "sayIt": "SKIB-ih-dee",
+    "meaning": "A silly word with no real meaning. Kids use it for anything weird or funny.",
+    "history": "From \"Skibidi Toilet,\" a popular 2023 YouTube cartoon series.",
+    "tip": "Kids love hearing adults say it. It means nothing, so you can't get it wrong.",
+    "example": "Is your homework done, or are you being skibidi?"
+  },
+  {
+    "word": "NPC",
+    "sayIt": "spelled out: N-P-C",
+    "meaning": "Someone acting like a robot, going through the motions without thinking.",
+    "history": "Stands for \"non-player character,\" the background people in video games.",
+    "tip": "Use it for anyone on autopilot, including yourself before coffee.",
+    "example": "Before my coffee, I'm basically an NPC."
+  },
+  {
+    "word": "Rizzler",
+    "sayIt": "RIZ-ler",
+    "meaning": "Someone with lots of charm. A smooth talker.",
+    "history": "Built from \"rizz\" around 2023.",
+    "tip": "A fun nickname for a charming grandchild.",
+    "example": "You got three dates to the dance? Look at the rizzler."
+  },
+  {
+    "word": "Ohio",
+    "sayIt": "oh-HY-oh",
+    "meaning": "Weird or strange. As in \"only in Ohio.\"",
+    "history": "Internet memes since about 2022 joke that bizarre things only happen in Ohio. It's a joke, not about the real state.",
+    "tip": "Use it for anything bizarre. Apologies to everyone in Ohio.",
+    "example": "A raccoon stole my sandwich off the porch. That's so Ohio."
+  },
+  {
+    "word": "Chat",
+    "sayIt": "CHAT",
+    "meaning": "Talking to an imaginary audience, like a livestreamer.",
+    "history": "Livestreamers talk to their viewers' chat box. Around 2024 people started saying \"chat\" in real life as a joke.",
+    "tip": "Start a sentence with \"Chat,\" as if your friends are watching live.",
+    "example": "Chat, is it normal to have six cats? Asking for me."
+  },
+  {
+    "word": "Lock in",
+    "sayIt": "lok IN",
+    "meaning": "To focus completely and get serious.",
+    "history": "Sports talk that went viral online around 2023.",
+    "tip": "Encourage a grandkid before a test or a big game.",
+    "example": "Finals are next week. Time to lock in!"
+  },
+  {
+    "word": "Crash out",
+    "sayIt": "KRASH owt",
+    "meaning": "To lose your temper or make a reckless choice.",
+    "history": "From hip-hop slang. It became hugely popular online in 2024.",
+    "tip": "Use it jokingly for small meltdowns.",
+    "example": "If the cable goes out during the game again, I'm crashing out."
+  },
+  {
+    "word": "Mother",
+    "sayIt": "MUH-ther",
+    "meaning": "An iconic woman everyone looks up to.",
+    "history": "From ballroom culture, where a \"house mother\" led and protected her group.",
+    "tip": "A huge compliment for any woman who's amazing.",
+    "example": "Grandma ran a 5K at 75. Mother."
+  },
+  {
+    "word": "Iconic",
+    "sayIt": "eye-KON-ik",
+    "meaning": "Legendary. Unforgettable.",
+    "history": "An old word that young people now use for anything memorable.",
+    "tip": "Use it for great family stories and moments.",
+    "example": "The time Grandpa fell in the lake at the reunion? Iconic."
+  },
+  {
+    "word": "Valid",
+    "sayIt": "VAL-id",
+    "meaning": "Acceptable, fair, or understandable.",
+    "history": "The everyday meaning of \"valid\" spread online in the 2010s as a casual way to agree.",
+    "tip": "A kind way to say \"I get it.\"",
+    "example": "You want to skip the party to sleep? Valid."
+  },
+  {
+    "word": "Based",
+    "sayIt": "BAYST",
+    "meaning": "Confidently being yourself, no matter what others think.",
+    "history": "The rapper Lil B gave it this positive meaning around 2010.",
+    "tip": "Use it for someone proudly doing their own thing.",
+    "example": "You wore socks with sandals to the mall? Based."
+  },
+  {
+    "word": "Pookie",
+    "sayIt": "POO-kee",
+    "meaning": "A sweet nickname for someone you love.",
+    "history": "An old pet name that went viral on TikTok in 2023.",
+    "tip": "Perfect for grandkids of any age.",
+    "example": "Good luck at your game today, pookie!"
+  },
+  {
+    "word": "Hangry",
+    "sayIt": "HANG-gree",
+    "meaning": "Cranky because you're hungry.",
+    "history": "A mix of \"hungry\" and \"angry.\" The Oxford English Dictionary added it in 2018.",
+    "tip": "A gentle way to explain a grumpy mood before lunch.",
+    "example": "Feed your grandfather, he's getting hangry."
+  },
+  {
+    "word": "Adulting",
+    "sayIt": "uh-DULT-ing",
+    "meaning": "Doing grown-up chores like paying bills or cooking.",
+    "history": "Became popular online in the mid-2010s.",
+    "tip": "Praise young adults who are figuring it out.",
+    "example": "You did your own taxes? Look at you adulting!"
+  },
+  {
+    "word": "Dupe",
+    "sayIt": "DOOP",
+    "meaning": "A cheaper copy of an expensive product.",
+    "history": "Short for \"duplicate.\" TikTok videos about bargain dupes took off around 2022.",
+    "tip": "Brag about your bargain finds.",
+    "example": "My purse is a dupe. Twelve dollars!"
+  },
+  {
+    "word": "Doomscrolling",
+    "sayIt": "DOOM-skroh-ling",
+    "meaning": "Endlessly scrolling through bad news on your phone.",
+    "history": "Became widely used in 2020.",
+    "tip": "A gentle nudge to put the phone down.",
+    "example": "Stop doomscrolling and come help me with the garden."
+  },
+  {
+    "word": "Thirsty",
+    "sayIt": "THUR-stee",
+    "meaning": "Desperate for attention or approval.",
+    "history": "Common slang since the 2000s.",
+    "tip": "Joke about yourself fishing for compliments.",
+    "example": "I posted three photos of my roses. Am I being thirsty?"
+  },
+  {
+    "word": "Pressed",
+    "sayIt": "PREST",
+    "meaning": "Upset or bothered, usually over something small.",
+    "history": "From Black American slang, spread widely online.",
+    "tip": "Ask \"why are you so pressed?\" when someone overreacts.",
+    "example": "Your brother is pressed because you ate the last cookie."
+  },
+  {
+    "word": "Petty",
+    "sayIt": "PET-ee",
+    "meaning": "Holding a grudge over something small, often on purpose and for fun.",
+    "history": "An old word for small or unimportant. Now people proudly admit to being petty.",
+    "tip": "Fun to admit to your own tiny grudges.",
+    "example": "I'm still not inviting the neighbor to the barbecue. I'm petty."
+  },
+  {
+    "word": "Opps",
+    "sayIt": "OPS",
+    "meaning": "Your rivals or enemies. Usually said as a joke.",
+    "history": "Short for \"opposition.\" From hip-hop slang.",
+    "tip": "Use it for silly rivals, like the squirrels raiding your bird feeder.",
+    "example": "The squirrels are back at the bird feeder. The opps are everywhere."
+  },
+  {
+    "word": "Clutch",
+    "sayIt": "KLUCH",
+    "meaning": "Coming through right when it matters most.",
+    "history": "Sports fans have called great pressure performances \"clutch\" since the mid-1900s.",
+    "tip": "Praise anyone who saves the day.",
+    "example": "You brought extra ice right when we ran out. Clutch!"
+  },
+  {
+    "word": "Banger",
+    "sayIt": "BANG-er",
+    "meaning": "A really great song, usually one you want to dance to.",
+    "history": "Music slang since the 2000s.",
+    "tip": "Call your favorite old song a banger. Grandkids will love it.",
+    "example": "\"Twist and Shout\" is still a banger."
+  },
+  {
+    "word": "Chef's kiss",
+    "sayIt": "shefs KISS",
+    "meaning": "Perfect. Just right.",
+    "history": "From the classic gesture of a chef kissing their fingertips. Now people say it out loud or type it.",
+    "tip": "Use it for anything perfectly done.",
+    "example": "Your thank-you note was chef's kiss."
+  },
+  {
+    "word": "Living for it",
+    "sayIt": "LIV-ing for it",
+    "meaning": "Absolutely loving something.",
+    "history": "From drag and ballroom culture, as in \"I'm living for this.\"",
+    "tip": "Show big enthusiasm for good news.",
+    "example": "You're coming home for the holidays? I'm living for it!"
+  },
+  {
+    "word": "Gas up",
+    "sayIt": "gas UP",
+    "meaning": "To hype someone up with compliments.",
+    "history": "From hip-hop slang, like filling someone's tank with confidence.",
+    "tip": "Every grandparent is a professional at this.",
+    "example": "Send me your graduation pictures so I can gas you up."
+  },
+  {
+    "word": "Cheugy",
+    "sayIt": "CHOO-gee",
+    "meaning": "Out of date or trying too hard to be trendy.",
+    "history": "Coined in 2013 by a student named Gaby Rasson. It went viral on TikTok in 2021.",
+    "tip": "Call your own outdated stuff cheugy before anyone else does.",
+    "example": "My Live Laugh Love sign is cheugy, but I love it."
+  },
+  {
+    "word": "Sksksk",
+    "sayIt": "SKSKSK (like a giggle)",
+    "meaning": "The sound of excited laughter in a text.",
+    "history": "A keyboard smash that became famous with the 2019 \"VSCO girl\" trend.",
+    "tip": "Type it when you're giddy about something.",
+    "example": "You're bringing the baby to visit?? Sksksk!"
+  },
+  {
+    "word": "And I oop",
+    "sayIt": "and eye OOP",
+    "meaning": "A funny way to react to an awkward surprise.",
+    "history": "From a 2019 viral video of drag performer Jasmine Masters.",
+    "tip": "Say it after a small, embarrassing oops.",
+    "example": "I waved at someone who was waving at the person behind me. And I oop."
+  },
+  {
+    "word": "It's the ___ for me",
+    "sayIt": "its the (blank) for mee",
+    "meaning": "Pointing out the one detail that stands out, good or bad.",
+    "history": "Became a popular phrase on TikTok and Twitter around 2019.",
+    "tip": "Fill in the blank with the funny detail.",
+    "example": "It's the matching sweaters for me. Adorable."
+  },
+  {
+    "word": "Hit the griddy",
+    "sayIt": "hit the GRID-ee",
+    "meaning": "To do a happy, high-kneed celebration dance.",
+    "history": "The dance was created by Allen \"Griddy\" Davis. NFL star Justin Jefferson made it famous around 2020.",
+    "tip": "Say it when you're celebrating good news.",
+    "example": "When the Vikings won, Grandpa hit the griddy."
+  },
+  {
+    "word": "Ong",
+    "sayIt": "ONG",
+    "meaning": "\"On God.\" I swear it's true.",
+    "history": "Short for \"on God,\" from Black American slang.",
+    "tip": "Add it to a text when you're completely serious.",
+    "example": "That was the biggest fish I've ever caught, ong."
+  },
+  {
+    "word": "FR",
+    "sayIt": "spelled out: F-R",
+    "meaning": "\"For real.\" Seriously.",
+    "history": "A texting shortcut. Saying it twice, \"fr fr,\" makes it extra serious.",
+    "tip": "Add it to show you agree completely.",
+    "example": "This weather is too cold, fr."
+  },
+  {
+    "word": "NGL",
+    "sayIt": "spelled out: N-G-L",
+    "meaning": "\"Not gonna lie.\" Being honest.",
+    "history": "A texting shortcut popular since the 2010s.",
+    "tip": "Use it before an honest little confession.",
+    "example": "NGL, I cried at your recital."
+  },
+  {
+    "word": "TBH",
+    "sayIt": "spelled out: T-B-H",
+    "meaning": "\"To be honest.\"",
+    "history": "A texting shortcut popular since the late 2000s.",
+    "tip": "Works at the start or end of a sentence.",
+    "example": "TBH, your cookies are better than mine now."
+  },
+  {
+    "word": "SMH",
+    "sayIt": "spelled out: S-M-H",
+    "meaning": "\"Shaking my head.\" Disappointment or disbelief.",
+    "history": "A texting shortcut that's been around since the late 2000s.",
+    "tip": "Use it for playful disapproval.",
+    "example": "You forgot your coat again? SMH."
+  },
+  {
+    "word": "ILY",
+    "sayIt": "spelled out: I-L-Y",
+    "meaning": "\"I love you.\"",
+    "history": "A texting shortcut that's been around since texting began.",
+    "tip": "End every text to the grandkids with it.",
+    "example": "Have a great first day of school. ILY!"
+  },
+  {
+    "word": "WYD",
+    "sayIt": "spelled out: W-Y-D",
+    "meaning": "\"What you doing?\"",
+    "history": "A texting shortcut popular since the 2010s.",
+    "tip": "A casual way to check in.",
+    "example": "WYD this weekend? Want to come for dinner?"
+  },
+  {
+    "word": "Dip",
+    "sayIt": "DIP",
+    "meaning": "To leave, usually quickly.",
+    "history": "Has meant to leave for decades. It's still common today.",
+    "tip": "Use it when you're heading out.",
+    "example": "Great party, but I've got to dip. Early church tomorrow."
+  },
+  {
+    "word": "Facts",
+    "sayIt": "FAKTS",
+    "meaning": "\"That's true. I agree.\"",
+    "history": "Popular in hip-hop and online since the 2000s.",
+    "tip": "A one-word reply when you completely agree.",
+    "example": "You said Grandma's gravy is the best? Facts."
+  },
+  {
+    "word": "Sigma",
+    "sayIt": "SIG-muh",
+    "meaning": "Cool and independent, like a lone wolf. Kids often say it as a joke.",
+    "history": "From internet memes about a \"sigma\" lone-wolf personality. Kids use it jokingly for anything cool.",
+    "tip": "Say it with a straight face for maximum laughs.",
+    "example": "Grandpa ate lunch alone and read the paper. Very sigma."
+  },
+  {
+    "word": "Baddie",
+    "sayIt": "BAD-ee",
+    "meaning": "A confident, stylish woman.",
+    "history": "Once meant a movie villain. Social media turned it into a compliment.",
+    "tip": "A compliment, not an insult.",
+    "example": "Grandma in her new sunglasses is a total baddie."
+  },
+  {
+    "word": "Boo",
+    "sayIt": "BOO",
+    "meaning": "Sweetheart.",
+    "history": "Popular in R&B music, like Usher and Alicia Keys' 2004 song \"My Boo.\"",
+    "tip": "A sweet name for a partner or grandchild.",
+    "example": "Happy birthday, boo!"
+  },
+  {
+    "word": "Jit",
+    "sayIt": "JIT",
+    "meaning": "A kid or a young person.",
+    "history": "Slang from Florida and the South that spread online.",
+    "tip": "Use it for the youngest one in the family.",
+    "example": "The little jit beat me at checkers again."
+  },
+  {
+    "word": "Screaming",
+    "sayIt": "SKREE-ming",
+    "meaning": "Laughing really hard, in a text.",
+    "history": "Texting slang. Saying \"I'm screaming\" means it's hilarious, not that anything's wrong.",
+    "tip": "Reply to funny texts with it, or with \"I'm screaming.\"",
+    "example": "Your cat in that Halloween costume? I'm screaming."
   }
 ];
