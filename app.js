@@ -32,6 +32,11 @@ function showWord() {
   const slug = entry.word.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   document.getElementById("moreLink").href = "words/" + slug + ".html";
   document.getElementById("example").textContent = "“" + entry.example + "”";
+  // What the "Hear it" button says: spell out abbreviations like "NGL", read "___" as "blank"
+  document.getElementById("speakBtn").setAttribute("data-speak",
+    entry.sayIt.indexOf("spelled out") === 0
+      ? entry.word.replace(/[^A-Za-z]/g, "").split("").join(" ")
+      : entry.word.replace(/\s*\(.*?\)/g, "").replace(/_+/g, "blank"));
   document.getElementById("copied").textContent = "";
 
   // You can't peek at future words. "Next day" only goes back toward today.
