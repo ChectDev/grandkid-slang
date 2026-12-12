@@ -194,5 +194,101 @@ const EMOJIS = [
     "details": "Used for awkward silences, or not knowing how to react.",
     "example": "When you all started talking about crypto 🧍",
     "tip": "Use it when you're lost in a conversation."
+  },
+  {
+    "emoji": "🥹",
+    "name": "Face holding back tears",
+    "meaning": "Touched, proud, or moved by something sweet.",
+    "details": "Happy, emotional tears. Young people use it for heartwarming moments.",
+    "example": "You saved your allowance to buy me flowers? 🥹",
+    "tip": "Perfect when a grandkid does something thoughtful."
+  },
+  {
+    "emoji": "🙄",
+    "name": "Face with rolling eyes",
+    "meaning": "Annoyed, unimpressed, or \"oh, please.\"",
+    "details": "Often playful between family members, but it can come across as rude if the conversation is serious.",
+    "example": "Grandpa told the fishing story again 🙄😂",
+    "tip": "Pair it with a laughing emoji to keep it friendly."
+  },
+  {
+    "emoji": "😏",
+    "name": "Smirking face",
+    "meaning": "Sly, cheeky, or \"I know something you don't.\"",
+    "details": "It can also be flirty, so young people may read extra meaning into it.",
+    "example": "Guess who made your favorite cookies 😏",
+    "tip": "Fine for playful teasing. Skip it if you mean a plain smile."
+  },
+  {
+    "emoji": "🙏",
+    "name": "Folded hands",
+    "meaning": "Please, thank you, or praying.",
+    "details": "Some people see a high-five in it, but almost everyone uses it for \"please\" or \"thanks.\"",
+    "example": "Can someone help me set up the new TV? 🙏",
+    "tip": "A polite way to ask for a favor."
+  },
+  {
+    "emoji": "👻",
+    "name": "Ghost",
+    "meaning": "Ghosting someone, disappearing, or just being playful and spooky.",
+    "details": "Comes from \"ghosting,\" which means suddenly stopping all replies.",
+    "example": "Haven't heard from you in weeks 👻",
+    "tip": "A gentle, funny way to say \"where did you go?\""
+  },
+  {
+    "emoji": "🚩",
+    "name": "Red flag",
+    "meaning": "A warning sign. Something about a person or situation is not okay.",
+    "details": "Used a lot when talking about dating, or anything that seems suspicious.",
+    "example": "He doesn't like dogs? 🚩🚩",
+    "tip": "Use it jokingly about small things, like someone who hates pie."
+  },
+  {
+    "emoji": "☕",
+    "name": "Hot beverage",
+    "meaning": "Gossip, or \"the tea.\" Sometimes it just means coffee.",
+    "details": "Comes from the slang phrase \"spill the tea,\" which means sharing gossip.",
+    "example": "I heard about the wedding drama ☕ Tell me everything!",
+    "tip": "Send it when you want the latest family news."
+  },
+  {
+    "emoji": "🫣",
+    "name": "Face with peeking eye",
+    "meaning": "Embarrassed, nervous, or scared to look.",
+    "details": "Like peeking through your fingers during a scary movie.",
+    "example": "Did you see my report card yet? 🫣",
+    "tip": "Use it for nervous or slightly embarrassing moments."
+  },
+  {
+    "emoji": "😮‍💨",
+    "name": "Face exhaling",
+    "meaning": "Relief, exhaustion, or a big sigh.",
+    "details": "It can mean \"phew, that's over\" or \"I'm so tired.\"",
+    "example": "Finally finished all the holiday shopping 😮‍💨",
+    "tip": "Use it after finishing something hard."
+  },
+  {
+    "emoji": "🤓",
+    "name": "Nerd face",
+    "meaning": "Being nerdy or a know-it-all, usually as a joke.",
+    "details": "Young people often reply with it when someone corrects them or shares a very detailed fact.",
+    "example": "Actually, a tomato is a fruit 🤓",
+    "tip": "Fun to use on yourself when you share a fun fact."
+  },
+  {
+    "emoji": "🫂",
+    "name": "People hugging",
+    "meaning": "A hug, comfort, and support.",
+    "details": "Often sent when someone is sad or going through a hard time.",
+    "example": "Sorry you had a rough day. Sending love 🫂",
+    "tip": "A warm way to comfort a grandkid from far away."
+  },
+  {
+    "emoji": "😩",
+    "name": "Weary face",
+    "meaning": "Fed up, exhausted, or wanting something badly.",
+    "details": "It can also mean being overwhelmed by something delicious or great.",
+    "example": "Homework all weekend 😩",
+    "tip": "Use it to sympathize with a grandkid's long week."
   }
 ];

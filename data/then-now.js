@@ -23,5 +23,16 @@ const THEN_NOW = [
   { "then": "Burn!", "era": "1980s", "now": "Savage", "link": "Savage", "note": "What you say after a sharp comeback." },
   { "then": "Gag me with a spoon", "era": "1980s", "now": "The ick", "link": "The ick", "note": "That's gross. No thank you." },
   { "then": "Make like a tree and leave", "era": "1980s", "now": "I'm gonna dip", "link": "Dip", "note": "Time to go." },
-  { "then": "Don't have a cow", "era": "1990s", "now": "Why are you so pressed?", "link": "Pressed", "note": "Calm down, it's not a big deal." }
+  { "then": "Don't have a cow", "era": "1990s", "now": "Why are you so pressed?", "link": "Pressed", "note": "Calm down, it's not a big deal." },
+  { "then": "The big cheese", "era": "1920s", "now": "Main character", "link": "Main character", "note": "Someone who acts like the most important person in the room." },
+  { "then": "Cut a rug", "era": "1940s", "now": "Hit the griddy", "link": "Hit the griddy", "note": "Show off your dance moves." },
+  { "then": "A cool cat", "era": "1950s", "now": "Has aura", "link": "Aura", "note": "Someone who is effortlessly cool." },
+  { "then": "Spiffy", "era": "1950s", "now": "A lewk", "link": "Lewk", "note": "A sharp, stylish outfit." },
+  { "then": "Bad news", "era": "1950s", "now": "Red flag", "link": "Red flag", "note": "Someone you should stay away from." },
+  { "then": "Ankle-biter", "era": "1950s", "now": "Jit", "link": "Jit", "note": "A little kid or youngster." },
+  { "then": "Flipping your lid", "era": "1950s", "now": "Crashing out", "link": "Crash out", "note": "Losing your temper completely." },
+  { "then": "Right on!", "era": "1960s", "now": "Facts", "link": "Facts", "note": "That's so true. I agree." },
+  { "then": "Main squeeze", "era": "1970s", "now": "Bae", "link": "Bae", "note": "Your sweetheart." },
+  { "then": "Rad", "era": "1980s", "now": "Iconic", "link": "Iconic", "note": "Seriously impressive and memorable." },
+  { "then": "Talk to the hand", "era": "1990s", "now": "Say less", "link": "Say less", "note": "Both end the conversation, but \"say less\" actually means \"I'm in!\"" }
 ];

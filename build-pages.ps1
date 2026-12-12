@@ -18,7 +18,7 @@
 $root = $PSScriptRoot
 if ($root.Length -gt 150 -and -not $root.StartsWith('\\?\')) { $root = '\\?\' + $root }
 $site = "https://grandkidslang.com"
-$v = "4"   # bump this when style.css or the shared scripts change
+$v = "5"   # bump this when style.css or the shared scripts change
 $utf8 = New-Object System.Text.UTF8Encoding $false
 
 # Read the list out of a content file (everything between the first [ and the last ]).

@@ -55,5 +55,29 @@ const STARTERS = [
       "What's one thing that made you smile today?",
       "Want to hear what life was like when I was your age?"
     ]
+  },
+  {
+    "group": "At family gatherings",
+    "intro": "Holidays and birthdays are the perfect time for stories. These questions get the whole table talking.",
+    "questions": [
+      "What's your favorite holiday food, and who makes it best?",
+      "What's the funniest thing that's ever happened at a family get-together?",
+      "If our family had a theme song, what would it be?",
+      "Who in the family are you most like, and why?",
+      "What's one thing you're thankful for this year?",
+      "Should we start a new family tradition? What should it be?"
+    ]
+  },
+  {
+    "group": "Quick texts (easy to answer)",
+    "intro": "Busy grandkids answer short, fun questions fastest. These take just a few seconds to reply to.",
+    "questions": [
+      "Pizza or tacos tonight?",
+      "Send me a picture of what you're up to right now!",
+      "On a scale of 1 to 10, how was your week?",
+      "What's one word to describe your day?",
+      "What song should I listen to today?",
+      "Cats or dogs? Wrong answers only. 😄"
+    ]
   }
 ];

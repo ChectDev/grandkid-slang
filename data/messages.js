@@ -92,5 +92,35 @@ const MESSAGES = [
       { "text": "Saw a cat napping in the sun and thought of you. Mood.", "words": ["Mood"] },
       { "text": "No reason, just wanted to say ILY!", "words": ["ILY"] }
     ]
+  },
+  {
+    "occasion": "Valentine's Day",
+    "slug": "valentines",
+    "icon": "💝",
+    "messages": [
+      { "text": "Happy Valentine's Day to my favorite pookie! 💝", "words": ["Pookie"] },
+      { "text": "Roses are red, violets are blue, you're the GOAT and I love you.", "words": ["GOAT"] },
+      { "text": "Happy Valentine's Day, bestie! You live rent-free in my heart.", "words": ["Bestie", "Living rent-free"] }
+    ]
+  },
+  {
+    "occasion": "Back to school",
+    "slug": "back-to-school",
+    "icon": "🎒",
+    "messages": [
+      { "text": "First day of school! Go be the main character. 🎒", "words": ["Main character"] },
+      { "text": "Lock in this year. You've got this, and I'm already proud of you!", "words": ["Lock in"] },
+      { "text": "New school year, new era. Have the best first day!", "words": ["Era"] }
+    ]
+  },
+  {
+    "occasion": "New Year",
+    "slug": "new-year",
+    "icon": "🎆",
+    "messages": [
+      { "text": "Happy New Year! Here's to a year full of Ws. 🎆", "words": ["W (and L)"] },
+      { "text": "New year, same iconic grandkid. Love you!", "words": ["Iconic"] },
+      { "text": "Happy New Year, fam! This year is going to be lit.", "words": ["Fam", "Lit"] }
+    ]
   }
 ];

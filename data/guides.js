@@ -198,5 +198,102 @@ const GUIDES = [
       "Turning on \"Bold Text\" makes words even easier to read.",
       "Menu names vary by phone. If you can't find it, type \"font size\" into the search bar at the top of Settings."
     ]
+  },
+  {
+    "slug": "spot-scam-texts",
+    "title": "How to Spot a Scam Text (and What to Do)",
+    "summary": "Scammers often pretend to be a grandchild in trouble. Here's how to tell, and how to stay safe.",
+    "intro": "Scammers send texts and make calls pretending to be a grandchild, a bank, or a delivery company. They want you to act fast, before you have time to think. The good news: once you know the warning signs, scams are much easier to spot.",
+    "sections": [
+      {
+        "heading": "Warning signs",
+        "steps": [
+          "Someone says \"Hi Grandma, it's me!\" from a new or unknown number, and asks for money.",
+          "The message says it's an emergency: an arrest, an accident, or being stuck in another country.",
+          "They ask you to keep it a secret from the rest of the family.",
+          "They want payment by gift cards, a wire transfer, cryptocurrency, or an app like Zelle.",
+          "A text says there's a problem with your bank, a package, or a toll, and asks you to tap a link."
+        ]
+      },
+      {
+        "heading": "What to do",
+        "steps": [
+          "Don't reply, and don't tap any links in the message.",
+          "Call your grandchild, or their parent, using the number you already have saved. Not the number that texted you.",
+          "Ask a question only the real person would know, like the name of their first pet.",
+          "Never send money or gift card numbers to someone you haven't confirmed.",
+          "Forward scam texts to 7726 (it spells SPAM) to report them to your phone company, then delete the message."
+        ]
+      }
+    ],
+    "tips": [
+      "A real grandchild will never be upset that you double-checked.",
+      "Agree on a family \"safe word\" that only real family members know.",
+      "Banks and government agencies will never ask for gift cards or your password by text.",
+      "If you think you've been scammed, call your bank right away, then report it at reportfraud.ftc.gov."
+    ]
+  },
+  {
+    "slug": "send-a-voice-message",
+    "title": "How to Send a Voice Message",
+    "summary": "Let them hear your voice without a phone call. Grandkids love saving these.",
+    "intro": "A voice message is a short recording you send in a text conversation. It's great when typing is hard, and grandkids can listen whenever they're free. Button names can look a little different depending on your phone.",
+    "sections": [
+      {
+        "heading": "On an iPhone (Messages app)",
+        "steps": [
+          "Open the Messages app and tap the conversation with your grandchild.",
+          "Tap the plus (+) button next to the typing box, then tap \"Audio.\" On older iPhones, look for a sound-wave or microphone button instead.",
+          "Start talking. Your voice is being recorded.",
+          "Tap the stop button when you're done.",
+          "Tap the blue arrow to send it."
+        ]
+      },
+      {
+        "heading": "On an Android phone (Google Messages)",
+        "steps": [
+          "Open the Messages app and tap the conversation with your grandchild.",
+          "Tap the microphone icon next to the typing box.",
+          "Start talking. Your voice is being recorded.",
+          "Tap the stop button when you're done.",
+          "Tap the send arrow to send it."
+        ]
+      }
+    ],
+    "tips": [
+      "Keep it short and sweet. Under a minute is perfect.",
+      "Find a quiet spot so they can hear you clearly.",
+      "Try singing \"Happy Birthday.\" It's a message they'll keep forever."
+    ]
+  },
+  {
+    "slug": "save-a-photo-from-a-text",
+    "title": "How to Save a Photo From a Text Message",
+    "summary": "Keep the pictures your grandkids send so you can look at them anytime.",
+    "intro": "When a grandchild texts you a photo, it lives inside that conversation. Saving it puts a copy in your phone's photo collection, so you can find it easily, print it, or share it.",
+    "sections": [
+      {
+        "heading": "On an iPhone",
+        "steps": [
+          "Open the conversation in the Messages app.",
+          "Touch and hold your finger on the photo.",
+          "Tap \"Save\" in the menu that appears.",
+          "Open the Photos app. Your photo will be there with your newest pictures."
+        ]
+      },
+      {
+        "heading": "On an Android phone (Google Messages)",
+        "steps": [
+          "Open the conversation in the Messages app.",
+          "Tap the photo to open it full-screen.",
+          "Tap the three dots in the top corner, or the download arrow.",
+          "Tap \"Save.\" The photo goes to your Gallery or Google Photos app."
+        ]
+      }
+    ],
+    "tips": [
+      "Make a photo album just for the grandkids so their pictures are easy to find.",
+      "Saved photos can be printed at most drugstores, often right from your phone."
+    ]
   }
 ];
