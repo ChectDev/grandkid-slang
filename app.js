@@ -27,6 +27,10 @@ function showWord() {
   document.getElementById("sayIt").textContent = "Say it: " + entry.sayIt;
   document.getElementById("meaning").textContent = entry.meaning;
   document.getElementById("history").textContent = entry.history;
+  document.getElementById("tip").textContent = entry.tip;
+  // Link to this word's own page, e.g. words/rizz.html (same naming as build-pages.ps1)
+  const slug = entry.word.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  document.getElementById("moreLink").href = "words/" + slug + ".html";
   document.getElementById("example").textContent = "“" + entry.example + "”";
   document.getElementById("copied").textContent = "";
 

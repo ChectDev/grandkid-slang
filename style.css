@@ -129,3 +129,44 @@ footer a { padding: 8px 4px; display: inline-block; }
 .page li { margin-bottom: 8px; }
 .back-link { display: inline-block; padding: 8px 0; font-size: 1.1rem; }
 .updated { color: #555; font-style: italic; }
+
+/* Word pages: previous / next word buttons (links styled as buttons) */
+a.big-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  text-align: center;
+  padding: 8px 12px;
+}
+.word-nav { display: flex; gap: 12px; }
+.word-nav .big-btn { font-size: 1rem; }
+
+/* "Read more" and "All words" links on the home page */
+.more-link {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 1.1rem;
+  color: #1f4e8c;
+}
+
+/* All Words page */
+.word-list { list-style: none; padding: 0; }
+.word-list li {
+  background: #fff;
+  border: 2px solid #e2d9c8;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+.word-list a {
+  display: block;
+  padding: 14px 18px 0;
+  font-size: 1.3rem;
+  text-decoration: none;
+}
+.word-list span {
+  display: block;
+  padding: 2px 18px 14px;
+  color: #444;
+  font-size: 1rem;
+}
